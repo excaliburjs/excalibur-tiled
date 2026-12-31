@@ -61,7 +61,7 @@
       "cross-env": "10.1.0",
       "excalibur": "^1.0.0",
       "http-server": "14.1.1",
-      "json-diff": "1.1.0",
+      "json-diff": "1.1.1",
       "raw-loader": "4.0.2",
       "ts-loader": "9.6.2",
       "typescript": "7.1.2",
